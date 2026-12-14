@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14101f"/>
+      <stop offset="100%" stop-color="#2a1a3f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect x="0" y="316" width="1280" height="4" fill="url(#accent)"/>
+  <g font-family="Menlo, Monaco, 'Courier New', monospace">
+    <text x="640" y="126" text-anchor="middle" fill="#ece7f8" font-size="52" font-weight="bold">euron-subtitleforge</text>
+    <text x="640" y="176" text-anchor="middle" fill="#b9a8e8" font-size="22">Subtitles from local Whisper, with translation and a timing editor</text>
+    <text x="640" y="228" text-anchor="middle" fill="#7c6aa8" font-size="17">transcribe → fix timings → translate → export SRT/VTT · zero dependencies · built with Euron Code</text>
+  </g>
+  <g font-family="Menlo, Monaco, 'Courier New', monospace" font-size="16">
+    <text x="150" y="278" fill="#5fc878">✓ whisper local</text>
+    <text x="400" y="278" fill="#e8c26a">✎ timing editor</text>
+    <text x="680" y="278" fill="#8b5cf6">▶ translate</text>
+    <text x="940" y="278" fill="#8288a0">export .srt/.vtt · node:http · node:test</text>
+  </g>
+</svg>
