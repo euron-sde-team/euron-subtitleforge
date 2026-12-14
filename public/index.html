@@ -11,7 +11,10 @@
   <nav class="navbar is-fixed-top" role="navigation">
     <div class="container">
       <div class="navbar-brand">
-        <a class="navbar-item" href="#/"><strong>🎬 SubtitleForge</strong></a>
+        <a class="navbar-item" href="#/">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 4v16M17 4v16M2 9h5M2 15h5M17 9h5M17 15h5M7 12h10"/></svg>
+          <strong>SubtitleForge</strong>
+        </a>
         <a role="button" class="navbar-burger" aria-label="menu" data-target="main-nav">
           <span></span><span></span><span></span>
         </a>
@@ -24,7 +27,7 @@
         <div class="navbar-end">
           <div class="navbar-item">
             <a class="button is-ghost theme-toggle" id="theme-toggle" title="Toggle light / dark theme" aria-label="Toggle theme">
-              <span class="theme-icon">🌙</span>
+              <span class="theme-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
             </a>
           </div>
         </div>
@@ -51,7 +54,7 @@
             <label class="file-label">
               <input class="file-input" type="file" id="audio-file" accept="audio/*,video/*,.mp3,.mp4,.wav,.m4a,.webm,.ogg">
               <span class="file-cta">
-                <span class="file-icon">🎵</span>
+                <span class="file-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
                 <span class="file-label">Choose an audio or video file…</span>
               </span>
               <span class="file-name" id="audio-file-name">No file chosen</span>
@@ -69,7 +72,7 @@
                   <option value="large">large — best quality</option>
                 </select>
               </div>
-              <span class="icon is-small is-left">🧠</span>
+              <span class="icon is-small is-left"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 2.38-1.19 4.47-3 5.74V17a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-2.26C6.19 13.47 5 11.38 5 9a7 7 0 0 1 7-7z"/><path d="M9 21h6"/></svg></span>
             </div>
             <p class="help">Runs on your machine via whisper.cpp / whisper-ctranslate2 / openai-whisper. Nothing is uploaded.</p>
           </div>
@@ -121,7 +124,7 @@
         </div>
         <div class="level-right">
           <div class="buttons">
-            <a class="button" id="btn-back">← Projects</a>
+            <a class="button" id="btn-back"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Projects</a>
             <div class="file has-addons">
               <label class="file-label">
                 <input class="file-input" type="file" id="replace-audio" accept="audio/*,video/*">
@@ -136,7 +139,7 @@
             <button class="button is-info" id="btn-translate">Translate</button>
             <div class="dropdown is-right">
               <div class="dropdown-trigger">
-                <button class="button is-primary" aria-haspopup="true">Export ▾</button>
+                <button class="button is-primary" aria-haspopup="true">Export <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
               </div>
               <div class="dropdown-menu">
                 <div class="dropdown-content">
@@ -178,7 +181,7 @@
     <!-- 404 view -->
     <section id="view-404" class="view" hidden>
       <div class="has-text-centered mt-6">
-        <p class="display-emoji">🫥</p>
+        <p class="display-emoji"><svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 15h8M9 9h.01M15 9h.01"/></svg></p>
         <h1 class="title">Project not found</h1>
         <p class="subtitle has-text-muted">It may have been deleted.</p>
         <a href="#/projects" class="button is-primary mt-4">Back to projects</a>

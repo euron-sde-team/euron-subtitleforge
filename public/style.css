@@ -101,6 +101,16 @@ main.container { padding-top: 5.5rem; padding-bottom: 4rem; }
   .cue-actions { grid-column: 1 / -1; justify-content: flex-start; }
 }
 
+/* ---- icons ---- */
+.icon-svg { width: 1em; height: 1em; vertical-align: -0.125em; display: inline-block; }
+.icon-svg-lg { width: 1.4em; height: 1.4em; }
+.navbar-brand .navbar-item .icon-svg { width: 1.25rem; height: 1.25rem; margin-right: 0.4rem; color: var(--sf-primary); }
+.theme-toggle .icon-svg { width: 1.1rem; height: 1.1rem; }
+.file-icon .icon-svg { width: 1.1rem; height: 1.1rem; }
+.display-emoji .icon-svg { width: 2.4rem; height: 2.4rem; color: var(--sf-primary); }
+.button .icon-svg { margin-right: 0.3em; }
+.cue-actions .icon-svg { width: 0.9rem; height: 0.9rem; }
+
 /* ---- states ---- */
 .empty-state {
   text-align: center;

@@ -14,6 +14,16 @@ async function api(method, path, body) {
   return data;
 }
 
+// ---- icons (inline SVG, stroke style) ----
+const ICONS = {
+  edit: '<svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg>',
+  split: '<svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.12 15.88M14.47 14.48L20 20M8.12 8.12L12 12"/></svg>',
+  trash: '<svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M10 11v6M14 11v6"/></svg>',
+  film: '<svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 4v16M17 4v16M2 9h5M2 15h5M17 9h5M17 15h5M7 12h10"/></svg>',
+  moon: '<svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>',
+  sun: '<svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>',
+};
+
 // ---- toast ----
 function toast(message, kind = "success") {
   const el = document.createElement("div");
@@ -64,7 +74,7 @@ const themeRoot = document.documentElement;
 function applyTheme(theme) {
   themeRoot.dataset.theme = theme;
   const icon = document.querySelector("#theme-toggle .theme-icon");
-  if (icon) icon.textContent = theme === "dark" ? "☀️" : "🌙";
+  if (icon) icon.innerHTML = theme === "dark" ? ICONS.sun : ICONS.moon;
   try { localStorage.setItem("sf-theme", theme); } catch { /* private mode */ }
 }
 (function initTheme() {
@@ -188,7 +198,7 @@ async function loadProjects() {
   if (data.projects.length === 0) {
     list.innerHTML = `
       <div class="empty-state">
-        <p class="display-emoji">🎬</p>
+        <p class="display-emoji">${ICONS.film}</p>
         <p><b>No projects yet.</b></p>
         <p class="mt-2">Transcribe audio with local Whisper, or paste an existing SRT/VTT.</p>
         <a href="#/new" class="button is-primary mt-4">Create subtitles</a>
@@ -205,7 +215,7 @@ async function loadProjects() {
       </div>
       <div style="display:flex;gap:8px;align-items:center">
         <span class="tag status-${p.status}">${p.status}</span>
-        <button class="button is-small is-light btn-delete" title="Delete project">🗑</button>
+        <button class="button is-small is-light btn-delete" title="Delete project" aria-label="Delete project">${ICONS.trash}</button>
       </div>`;
     card.querySelector(".project-name").textContent = p.title;
     card.querySelector(".project-meta").textContent =
@@ -256,9 +266,9 @@ function renderCues() {
       <div class="cue-time">${fmtTime(cue.start)} → ${fmtTime(cue.end)}</div>
       <div class="cue-text"></div>
       <div class="cue-actions">
-        <button class="button is-small is-light btn-edit" title="Edit this cue">✏️</button>
-        <button class="button is-small is-light btn-split" title="Split into two">✂️</button>
-        <button class="button is-small is-light btn-del" title="Delete cue">🗑</button>
+        <button class="button is-small is-light btn-edit" title="Edit this cue" aria-label="Edit this cue">${ICONS.edit}</button>
+        <button class="button is-small is-light btn-split" title="Split into two" aria-label="Split into two">${ICONS.split}</button>
+        <button class="button is-small is-light btn-del" title="Delete cue" aria-label="Delete cue">${ICONS.trash}</button>
       </div>`;
     const textEl = row.querySelector(".cue-text");
     const ta = document.createElement("textarea");
