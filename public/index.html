@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SubtitleForge — local Whisper subtitles</title>
+  <link rel="stylesheet" href="/vendor/bulma.min.css">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav class="navbar is-fixed-top" role="navigation">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item" href="#/"><strong>🎬 SubtitleForge</strong></a>
+        <a role="button" class="navbar-burger" aria-label="menu" data-target="main-nav">
+          <span></span><span></span><span></span>
+        </a>
+      </div>
+      <div id="main-nav" class="navbar-menu">
+        <div class="navbar-start">
+          <a class="navbar-item" href="#/new" data-view="new">New subtitles</a>
+          <a class="navbar-item" href="#/projects" data-view="projects">Projects</a>
+        </div>
+        <div class="navbar-end">
+          <div class="navbar-item">
+            <a class="button is-ghost theme-toggle" id="theme-toggle" title="Toggle light / dark theme" aria-label="Toggle theme">
+              <span class="theme-icon">🌙</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container mt-6">
+    <!-- New subtitles view -->
+    <section id="view-new" class="view">
+      <div class="box panel-form">
+        <h1 class="title is-4">Create subtitles</h1>
+        <p class="subtitle is-6 has-text-muted">Transcribe with local Whisper, or paste an existing SRT/VTT.</p>
+
+        <div class="tabs is-boxed mt-4">
+          <ul>
+            <li class="is-active" data-tab="transcribe"><a>From audio / video</a></li>
+            <li data-tab="paste"><a>Paste SRT / VTT</a></li>
+          </ul>
+        </div>
+
+        <div id="tab-transcribe">
+          <div class="file is-boxed is-primary">
+            <label class="file-label">
+              <input class="file-input" type="file" id="audio-file" accept="audio/*,video/*,.mp3,.mp4,.wav,.m4a,.webm,.ogg">
+              <span class="file-cta">
+                <span class="file-icon">🎵</span>
+                <span class="file-label">Choose an audio or video file…</span>
+              </span>
+              <span class="file-name" id="audio-file-name">No file chosen</span>
+            </label>
+          </div>
+          <div class="field mt-4">
+            <label class="label" for="whisper-model">Whisper model</label>
+            <div class="control has-icons-left">
+              <div class="select is-fullwidth">
+                <select id="whisper-model">
+                  <option value="tiny">tiny — fastest</option>
+                  <option value="base">base</option>
+                  <option value="small" selected>small — recommended</option>
+                  <option value="medium">medium</option>
+                  <option value="large">large — best quality</option>
+                </select>
+              </div>
+              <span class="icon is-small is-left">🧠</span>
+            </div>
+            <p class="help">Runs on your machine via whisper.cpp / whisper-ctranslate2 / openai-whisper. Nothing is uploaded.</p>
+          </div>
+          <div class="field is-grouped is-grouped-right mt-4">
+            <div class="control">
+              <button class="button is-primary" id="btn-transcribe">Transcribe</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="tab-paste" hidden>
+          <div class="field">
+            <label class="label" for="paste-title">Project title</label>
+            <div class="control">
+              <input class="input" type="text" id="paste-title" placeholder="e.g. Lecture 3" maxlength="120">
+            </div>
+          </div>
+          <div class="field">
+            <label class="label" for="paste-text">Subtitle text (SRT or VTT)</label>
+            <div class="control">
+              <textarea class="textarea" id="paste-text" rows="8" placeholder="1&#10;00:00:01,000 --> 00:00:04,000&#10;Hello world"></textarea>
+            </div>
+          </div>
+          <div class="field is-grouped is-grouped-right mt-4">
+            <div class="control">
+              <button class="button is-primary" id="btn-paste">Create project</button>
+            </div>
+          </div>
+        </div>
+
+        <p id="new-error" class="help is-danger mt-3" hidden></p>
+      </div>
+    </section>
+
+    <!-- Projects list view -->
+    <section id="view-projects" class="view" hidden>
+      <h1 class="title is-4">Projects</h1>
+      <div id="project-list"></div>
+    </section>
+
+    <!-- Editor view -->
+    <section id="view-editor" class="view" hidden>
+      <div class="level">
+        <div class="level-left">
+          <div>
+            <h1 class="title is-4" id="editor-title">Untitled project</h1>
+            <p class="subtitle is-6 has-text-muted" id="editor-meta"></p>
+          </div>
+        </div>
+        <div class="level-right">
+          <div class="buttons">
+            <a class="button" id="btn-back">← Projects</a>
+            <div class="file has-addons">
+              <label class="file-label">
+                <input class="file-input" type="file" id="replace-audio" accept="audio/*,video/*">
+                <span class="file-cta"><span class="file-label">Re-transcribe audio</span></span>
+              </label>
+            </div>
+            <div class="select">
+              <select id="translate-target">
+                <option value="">Translate to…</option>
+              </select>
+            </div>
+            <button class="button is-info" id="btn-translate">Translate</button>
+            <div class="dropdown is-right">
+              <div class="dropdown-trigger">
+                <button class="button is-primary" aria-haspopup="true">Export ▾</button>
+              </div>
+              <div class="dropdown-menu">
+                <div class="dropdown-content">
+                  <a class="dropdown-item" id="btn-export-srt">Download .srt</a>
+                  <a class="dropdown-item" id="btn-export-vtt">Download .vtt</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="level">
+          <div class="level-left">
+            <div class="field has-addons mt-2">
+              <div class="control">
+                <button class="button" id="btn-shift-back" title="Shift all cues 0.5s earlier">−0.5s</button>
+              </div>
+              <div class="control">
+                <button class="button" id="btn-shift-fwd" title="Shift all cues 0.5s later">+0.5s</button>
+              </div>
+              <div class="control">
+                <input class="input" type="number" id="uniform-dur" placeholder="sec/cue" min="0.5" step="0.5" style="width:7rem">
+              </div>
+              <div class="control">
+                <button class="button" id="btn-uniform">Re-time evenly</button>
+              </div>
+            </div>
+          </div>
+          <div class="level-right">
+            <p class="help mt-2" id="editor-hint">Click a cue to edit its text and timings.</p>
+          </div>
+        </div>
+        <div id="cue-list"></div>
+      </div>
+    </section>
+
+    <!-- 404 view -->
+    <section id="view-404" class="view" hidden>
+      <div class="has-text-centered mt-6">
+        <p class="display-emoji">🫥</p>
+        <h1 class="title">Project not found</h1>
+        <p class="subtitle has-text-muted">It may have been deleted.</p>
+        <a href="#/projects" class="button is-primary mt-4">Back to projects</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast-root" class="toast-root"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
