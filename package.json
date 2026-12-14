@@ -1,0 +1,20 @@
+{
+  "name": "euron-subtitleforge",
+  "version": "1.0.0",
+  "description": "Subtitles from local Whisper, with translation and an editor to fix timings.",
+  "type": "commonjs",
+  "bin": {
+    "euron-subtitleforge": "server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/euron-sde-team/euron-subtitleforge.git"
+  },
+  "homepage": "https://github.com/euron-sde-team/euron-subtitleforge#readme",
+  "keywords": ["subtitles", "whisper", "transcription", "translation", "srt", "vtt", "video"]
+}
