@@ -152,7 +152,9 @@ main.container { padding-top: 5.5rem; padding-bottom: 4rem; }
 @keyframes sf-toast-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 
 /* ---- editor toolbar ---- */
-#view-editor .level-right .buttons { flex-wrap: wrap; justify-content: flex-end; }
+#view-editor .level-right .buttons { flex-wrap: wrap; justify-content: flex-end; align-items: center; }
+#view-editor .level-right .buttons .file,
+#view-editor .level-right .buttons .select { align-self: center; }
 #editor-title { color: #241c3b; }
 
 /* ================= dark theme ================= */
