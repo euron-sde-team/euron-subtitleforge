@@ -1,0 +1,316 @@
+{
+  "projects": [
+    {
+      "id": "ff86ca224b83",
+      "title": "E2E Lecture",
+      "sourceLanguage": "auto",
+      "targetLanguage": "es",
+      "status": "exported",
+      "cues": [
+        {
+          "start": 0,
+          "end": 3,
+          "text": "hola and welcome"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "text": "— E2E edit."
+        },
+        {
+          "start": 6,
+          "end": 9,
+          "text": "Today we talk about subtitles."
+        }
+      ],
+      "createdAt": "2026-12-14T19:13:46.125Z",
+      "seq": 8
+    },
+    {
+      "id": "e1ddae1be9e9",
+      "title": "Lecture 3 — Subtitles",
+      "sourceLanguage": "auto",
+      "targetLanguage": "",
+      "status": "draft",
+      "cues": [
+        {
+          "start": 1,
+          "end": 4,
+          "text": "Hello and welcome to this lecture."
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "text": "Today we talk about subtitles."
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "text": "Let us begin."
+        }
+      ],
+      "createdAt": "2026-12-14T19:26:09.439Z",
+      "seq": 9
+    },
+    {
+      "id": "ff2186594cbd",
+      "title": "Lecture 3 — Subtitles",
+      "sourceLanguage": "auto",
+      "targetLanguage": "",
+      "status": "draft",
+      "cues": [
+        {
+          "start": 1,
+          "end": 4,
+          "text": "Hello and welcome to this lecture."
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "text": "Today we talk about subtitles."
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "text": "Let us begin."
+        }
+      ],
+      "createdAt": "2026-12-14T19:28:22.871Z",
+      "seq": 10
+    },
+    {
+      "id": "a7b150a09b89",
+      "title": "Lecture 3 — Subtitles",
+      "sourceLanguage": "auto",
+      "targetLanguage": "",
+      "status": "draft",
+      "cues": [
+        {
+          "start": 1,
+          "end": 4,
+          "text": "Hello and welcome to this lecture."
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "text": "Today we talk about subtitles."
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "text": "Let us begin."
+        }
+      ],
+      "createdAt": "2026-12-14T19:28:46.351Z",
+      "seq": 11
+    },
+    {
+      "id": "d498326a1ecb",
+      "title": "E2E Lecture",
+      "sourceLanguage": "auto",
+      "targetLanguage": "es",
+      "status": "exported",
+      "cues": [
+        {
+          "start": 0,
+          "end": 3,
+          "text": "hola and welcome"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "text": "— E2E edit."
+        },
+        {
+          "start": 6,
+          "end": 9,
+          "text": "Today we talk about subtitles."
+        }
+      ],
+      "createdAt": "2026-12-14T19:30:50.856Z",
+      "seq": 12
+    },
+    {
+      "id": "1887473e9636",
+      "title": "E2E Lecture",
+      "sourceLanguage": "auto",
+      "targetLanguage": "es",
+      "status": "exported",
+      "cues": [
+        {
+          "start": 0,
+          "end": 3,
+          "text": "hola and welcome"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "text": "— E2E edit."
+        },
+        {
+          "start": 6,
+          "end": 9,
+          "text": "Today we talk about subtitles."
+        }
+      ],
+      "createdAt": "2026-12-14T19:38:38.338Z",
+      "seq": 13
+    },
+    {
+      "id": "439ac330e801",
+      "title": "Lecture 3 — Subtitles",
+      "sourceLanguage": "auto",
+      "targetLanguage": "",
+      "status": "draft",
+      "cues": [
+        {
+          "start": 1,
+          "end": 4,
+          "text": "Hello and welcome to this lecture."
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "text": "Today we talk about subtitles."
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "text": "Let us begin."
+        }
+      ],
+      "createdAt": "2026-12-14T19:38:52.810Z",
+      "seq": 14
+    },
+    {
+      "id": "79363bde532c",
+      "title": "Lecture 3 — Subtitles",
+      "sourceLanguage": "auto",
+      "targetLanguage": "",
+      "status": "draft",
+      "cues": [
+        {
+          "start": 1,
+          "end": 4,
+          "text": "Hello and welcome to this lecture."
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "text": "Today we talk about subtitles."
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "text": "Let us begin."
+        }
+      ],
+      "createdAt": "2026-12-14T19:50:19.393Z",
+      "seq": 15
+    },
+    {
+      "id": "8ce59c5a85fd",
+      "title": "E2E Lecture",
+      "sourceLanguage": "auto",
+      "targetLanguage": "",
+      "status": "draft",
+      "cues": [
+        {
+          "start": 1,
+          "end": 4,
+          "text": "Hello and welcome to this lecture."
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "text": "Today we talk about subtitles."
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "text": "Let us begin."
+        }
+      ],
+      "createdAt": "2026-12-14T19:55:08.947Z",
+      "seq": 16
+    },
+    {
+      "id": "f228eb50aa61",
+      "title": "E2E Lecture",
+      "sourceLanguage": "auto",
+      "targetLanguage": "",
+      "status": "draft",
+      "cues": [
+        {
+          "start": 1,
+          "end": 4,
+          "text": "Hello and welcome to this lecture."
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "text": "Today we talk about subtitles."
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "text": "Let us begin."
+        }
+      ],
+      "createdAt": "2026-12-14T19:55:22.673Z",
+      "seq": 17
+    },
+    {
+      "id": "d6152bb9d8ec",
+      "title": "E2E Lecture",
+      "sourceLanguage": "auto",
+      "targetLanguage": "",
+      "status": "draft",
+      "cues": [
+        {
+          "start": 1,
+          "end": 4,
+          "text": "Hello and welcome to this lecture."
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "text": "Today we talk about subtitles."
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "text": "Let us begin."
+        }
+      ],
+      "createdAt": "2026-12-14T19:55:38.257Z",
+      "seq": 18
+    },
+    {
+      "id": "c6967fcf3076",
+      "title": "Lecture 3 — Subtitles",
+      "sourceLanguage": "auto",
+      "targetLanguage": "",
+      "status": "draft",
+      "cues": [
+        {
+          "start": 1,
+          "end": 4,
+          "text": "Hello and welcome to this lecture."
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "text": "Today we talk about subtitles."
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "text": "Let us begin."
+        }
+      ],
+      "createdAt": "2026-12-14T19:57:59.113Z",
+      "seq": 19
+    }
+  ]
+}
