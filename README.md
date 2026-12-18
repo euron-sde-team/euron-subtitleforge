@@ -75,15 +75,15 @@ PORT is configurable: `PORT=8080 npm start`.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/assets/screenshots/01-create.png" alt="Create view (light)"><br><sub><b>Create.</b> Upload audio or paste SRT/VTT — in the light theme.</sub></td>
-    <td width="50%"><img src="docs/assets/screenshots/02-create-dark.png" alt="Create view (dark)"><br><sub><b>Dark theme.</b> One click in the navbar switches; the choice is remembered.</sub></td>
+    <td width="50%"><img src="docs/assets/screenshots/01-create.png" alt="Create view"><br><sub><b>Create.</b> Upload audio or paste SRT/VTT — in the light theme.</sub></td>
+    <td width="50%"><img src="docs/assets/screenshots/02-editor.png" alt="Editor view"><br><sub><b>Editor.</b> Cue list with timestamps; shift, split, re-time, translate, export.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/assets/screenshots/03-editor.png" alt="Editor view"><br><sub><b>Editor.</b> Cue list with timestamps; shift, split, re-time, translate, export.</sub></td>
-    <td width="50%"><img src="docs/assets/screenshots/04-editor-editing.png" alt="Editor editing mode"><br><sub><b>Editing.</b> Click a cue to edit its text and timings directly.</sub></td>
+    <td width="50%"><img src="docs/assets/screenshots/03-editor-edit.png" alt="Editor editing mode"><br><sub><b>Editing.</b> Click a cue to edit its text directly.</sub></td>
+    <td width="50%"><img src="docs/assets/screenshots/04-projects.png" alt="Projects list"><br><sub><b>Projects.</b> All saved projects with status and cue count.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/assets/screenshots/05-projects.png" alt="Projects list"><br><sub><b>Projects.</b> All saved projects with status and cue count.</sub></td>
+    <td width="50%"><img src="docs/assets/screenshots/05-editor-dark.png" alt="Editor view (dark)"><br><sub><b>Dark theme.</b> One click in the navbar switches; the choice is remembered.</sub></td>
     <td></td>
   </tr>
 </table>
