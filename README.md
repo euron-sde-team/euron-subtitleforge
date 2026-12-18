@@ -115,6 +115,18 @@ runner — no real binary needed), the offline translation fallback, the JSON
 store (create/update/delete, persistence across restarts), and the HTTP API
 (including 400/404/422 paths) against an ephemeral-port server.
 
+## 🏗️ Architecture
+
+SubtitleForge is a zero-dependency, local-first Node process: transcription
+shells out to the user's own Whisper CLI (three flavours probed), translation
+prefers a local LibreTranslate endpoint and degrades to an offline phrase
+table, and all parsing/cue-editing logic is pure functions over one canonical
+`{start, end, text}` cue shape. External effects (Whisper binary, translate
+endpoint, store file) are injectable everywhere, so the test suite runs fully
+offline with fakes.
+
+Full architecture document → [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
+
 <h3 align="center">Built with Euron Code</h3>
 
 <p align="center">This repository was built with <b><a href="https://euron.one/code-agent">Euron Code</a></b>, the terminal coding agent for Euron students — from the people who build these platforms. If you like how this repository is built, come and see what we build with it.</p>
@@ -136,6 +148,7 @@ store (create/update/delete, persistence across restarts), and the HTTP API
 - [Screenshots](#️-screenshots)
 - [API](#-api)
 - [Tests](#-tests)
+- [Architecture](docs/ARCHITECTURE.md)
 - [Contributing](#-contributing)
 - [License](#-license)
 
